@@ -1,0 +1,14 @@
+{
+  "name": "sheber-barber-miniapp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Telegram Mini App for men's barbershop booking with 50% Kaspi prepayment and full admin panel (Node.js 22+)",
+  "type": "module",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js",
+    "test": "node --no-warnings --test src/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
